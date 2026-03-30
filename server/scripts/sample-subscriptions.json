@@ -1,0 +1,44 @@
+[
+  {
+    "clientEmail": "client@example.com",
+    "clientName": "Jane Dlamini",
+    "externalId": "SCH-001",
+    "planName": "SecureConnect Pro",
+    "clientType": "school",
+    "status": "active",
+    "amount": 1250,
+    "fuelDeduction": 120,
+    "totalPaid": 3800,
+    "lastPaymentDate": "2026-03-05T00:00:00.000Z",
+    "minimumTermMonths": 24,
+    "currency": "SZL",
+    "interval": "month",
+    "nextBillingDate": "2026-04-14T00:00:00.000Z",
+    "startDate": "2026-01-01T00:00:00.000Z",
+    "serviceAddress": "Plot 12, Mbabane",
+    "coveredStudents": [
+      { "name": "Nomsa Mthethwa", "grade": "Grade 5" },
+      { "name": "Sibusiso Dlamini", "grade": "Grade 7" }
+    ],
+    "services": ["CCTV", "Wi-Fi", "Access Control"]
+  },
+  {
+    "clientEmail": "client@example.com",
+    "clientName": "Jane Dlamini",
+    "externalId": "HOME-021",
+    "planName": "PowerWatch Solar",
+    "clientType": "home",
+    "status": "active",
+    "amount": 980,
+    "fuelDeduction": 80,
+    "totalPaid": 1960,
+    "lastPaymentDate": "2026-03-02T00:00:00.000Z",
+    "minimumTermMonths": 24,
+    "currency": "SZL",
+    "interval": "month",
+    "nextBillingDate": "2026-04-20T00:00:00.000Z",
+    "startDate": "2026-02-01T00:00:00.000Z",
+    "serviceAddress": "Plot 12, Mbabane",
+    "services": ["Solar Monitoring"]
+  }
+]
